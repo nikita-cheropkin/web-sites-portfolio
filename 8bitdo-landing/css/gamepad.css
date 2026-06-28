@@ -1,0 +1,397 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+     --color-two: rgb(61, 60, 60);
+     font-family: system-ui;
+     overflow-x: hidden;
+     --receiver-color: rgb(219, 219, 219);
+     --mouse-color: rgb(186, 181, 171);
+     --keyboard-color: rgb(105, 84, 61);
+}
+
+header {
+    background-color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav {
+    margin-right: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+header nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: system-ui;
+    transition: .5s;
+    padding: 10px;
+    border-bottom: 2px solid transparent;
+}
+
+header nav a:hover {
+    border-bottom-color: black;
+}
+
+header img {
+    padding: 10px;
+}
+
+.head-sct {
+    background-color: black;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.head-sct h1, p, button {
+    margin-bottom: 20px;
+    animation: appearance 3.5s ease forwards;
+}
+
+@keyframes appearance {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.head-sct button {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+    position: relative;
+    transition: .5s;
+    cursor: pointer;
+}
+
+.head-sct button:hover {
+    background-color: white;
+    color: black;
+}
+
+.basket {
+    position: relative;
+    top: 5px;
+    font-size: 24px;
+}
+.left-text {
+    flex: 1;
+    color: white;
+    font-family: system-ui;
+}
+
+.right-img img:not(#kbrd) {
+    animation: moving 2.5s ease forwards;
+    padding: 20px;
+}
+
+@keyframes moving {
+    from { 
+        transform: translateX(500px);
+     }    
+}
+
+.mouse-sct {
+    background-color: rgb(186, 181, 171);
+    display: flex;
+    align-items: center;
+}
+
+.img-scale {
+    transform: scaleX(-1);
+    
+}
+
+@keyframes img-mouse {
+    from { transform: translateX(200px); }
+}
+
+.right-text2 {
+    flex: 1;
+    color: white;
+    font-family: system-ui;
+    padding: 20px 10px;
+    margin-left: 10px;
+    animation: appearance 3.5s ease forwards;
+}
+
+.left-img {
+    flex: 1;
+    padding: 20px;
+}
+
+.mouse-sct button {
+    background-color: white;
+    color: black;
+    border: none;
+    outline: 4px solid transparent;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+    transition: .5s;
+    cursor: pointer;
+}
+
+.mouse-sct button:hover {
+    outline-color: white;
+    outline-offset: 5px;    
+}
+
+.receiver-sct {
+    background-color: rgb(219, 219, 219);
+    display: flex;
+    align-items: center;
+}
+
+#receiver {
+    transform: rotate(30deg);
+    animation: img-receiver 1.5s ease forwards;
+}
+
+@keyframes img-receiver {
+    from { transform: translateX(-200px) rotate(30deg); }
+}
+
+.left-text3 {
+    flex: 1;
+    color: black;
+    font-family: system-ui;
+    padding: 20px 10px;
+    margin: 10px;
+    animation: appearance 3.5s ease forwards;
+}
+
+.receiver-sct button {
+    background-color: black;
+    color: white;
+    outline: 4px inset transparent;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+    position: relative;
+    transition: .5s;
+    cursor: pointer;
+}
+
+.receiver-sct button:hover {
+    outline-color: black;
+    outline-offset: 5px;
+}
+
+#receiver {
+    transform: rotate(30deg);
+    animation: img-receiver 1.5s ease forwards;
+}
+
+
+.left-text3 {
+    flex: 1;
+    color: black;
+    font-family: system-ui;
+    padding: 20px 10px;
+    margin: 10px;
+    animation: appearance 3.5s ease forwards;
+}
+
+.receiver-sct button {
+    background-color: black;
+    color: white;
+    outline: 4px inset transparent;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+    position: relative;
+    transition: .5s;
+    cursor: pointer;
+    float: lef;
+    backdrop-filter: blur(5px);
+}
+
+.receiver-sct button:hover {
+    outline-color: black;
+    outline-offset: 5px;
+}
+
+.keyboard-sct {
+    background-color: rgb(105, 84, 61);
+    display: flex;
+    align-items: center;
+}
+
+.img-kbrd {
+    width: 100%;
+    height: 100%;
+}
+
+
+.right-text4 {
+    flex: 1;
+    color: white;
+    font-family: system-ui;
+    padding: 20px 10px;
+    margin-left: 10px;
+    animation: appearance 3.5s ease forwards;
+    text-align: center;
+}
+
+.left-img-cover {
+    flex: 1;
+}
+
+.keyboard-sct button {
+    background-color: white;
+    color: black;
+    border: none;
+    outline: 4px solid transparent;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+    transition: .5s;
+    cursor: pointer;
+}
+
+.keyboard-sct button:hover {
+    outline-color: white;
+    outline-offset: 5px;    
+}
+
+
+.our-products {
+    background-color: var(--receiver-color);
+    color: black;
+}
+
+.our-products h1 {
+    padding: 10px;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 350px);
+    grid-template-rows: repeat(4, 350px);
+    grid-template-areas: 
+    "product-one product-one product-two product-two"
+    "product-one product-one product-three product-four";
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.product-card {
+   /*  background-image: linear-gradient(var(--color-two), rgb(118, 117, 117)); */
+    background-color: var(--color-two);
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    cursor: pointer;
+    position: relative;
+    transition: .5s;
+}
+
+#card-one:hover {
+    background-color: black;
+}
+
+#card-two:hover {
+    background-color: var(--keyboard-color);
+}
+
+#card-three:hover {
+    background-color: var(--mouse-color);
+}
+
+#card-four:hover {
+    background-color: grey;
+}
+
+#img2 {
+    position: relative;
+    bottom: 120px;
+    rotate: 24deg;
+}
+
+#img3 {
+    position: relative;
+    top: 30px;
+}
+
+#img4 {
+    position: relative;
+    left: -80px;
+    bottom: 80px;
+    rotate: 24deg;
+}
+
+footer {
+    padding: 100px;
+    background-color: whitesmoke;
+    margin-top: 50px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    align-items: center;
+}
+
+.grid-block a {
+    display: block;
+    color: black;
+    text-decoration: none;
+    transition: .5s
+}
+
+.grid-block a:hover {
+    text-decoration: underline;
+}
+
+#signature {
+    margin-top: 70px;
+    cursor: pointer;
+}
+
+.tooltip-container {
+    position: relative;
+    margin-left: 70px;
+    width: max-content;
+}
+
+.tooltip {
+    background-color: var(--color-two);
+    padding: 10px;
+    color: white;
+    font-family: cursive;
+    padding: 10px;
+    width: max-content;
+    height: max-content;
+    border-radius: 15px;
+    position: absolute;
+    top: -10px;
+    left: -70px;
+    opacity: 0;
+    transition: 0.5s;
+    font-size: 20px;
+}
+
+.tooltip::after {
+    content: "";
+    border: 5px solid transparent;
+    border-top-color: var(--color-two);
+    position: absolute;
+    left: 46%;
+    bottom: -10px;
+}
+
+.tooltip-container:hover .tooltip {
+    opacity: 1;
+}
