@@ -1,0 +1,751 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: system-ui;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--nintendo-color);
+    border-radius: 15px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #aa111d;
+}
+
+:root {
+    --nintendo-color: #e60012;
+}
+
+body {
+    background-color: white;
+}
+
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-header nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-right: 20px;
+}
+
+.main-header nav a {
+    color: black;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: .2s;
+}
+
+.main-header nav a:hover {
+    color: var(--nintendo-color);
+}
+
+.header-icons {
+    font-size: 20px;
+}
+
+.first-block-hd {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-ico {
+    font-size: 1.3em;
+}
+
+.logo-block {
+    background-color: #e60012;
+    padding: 10px;
+}
+
+.input-search {
+    border-bottom: 2px solid black;
+    width: 30vw;
+    display: flex;
+    align-items: center;
+}
+
+.input-search h6 {
+    display: flex;
+    width: 40%;
+    align-items: center;
+    font-size: 0.8em;
+    gap: 10px;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.arrow-ico {
+    font-size: 1.3em;
+}
+
+.input-search h6:hover {
+    color: var(--nintendo-color);
+}
+
+input[type="search"] {
+    height: 100%s;
+    padding: 10px;
+    border: none;
+    width: 100%;
+}
+
+input[type="search"]:focus {
+    outline: none;
+}
+
+.select-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+}
+
+.select-menu a {
+    color: black;
+    transition: .5s;
+    padding: 5px;
+    border: 5px solid transparent;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-weight: bold;
+    gap: 10px;
+}
+
+.select-menu a:hover {
+    color: #e60012;
+    border-bottom-color: #e60012;
+    fill: #e60012;
+}
+
+.svg-ico {
+  width: 20px;
+  height: 20px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.top-line {
+    background-color: #f8f8f8;
+    padding: 10px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.top-line p {
+    width: max-content;
+    padding-right: 15px;
+    color: #868889;
+}
+
+.top-line p:first-child {
+    border-right: 2px solid #ccc;
+}
+
+.top-line p span {
+    font-weight: bold;
+    color: black;
+}
+
+.top-line p a {
+    color: #868889;
+}
+
+.color-ico {
+    fill: var(--nintendo-color);
+    padding-right: 5px;
+}
+
+.first-game {
+    background-color: #d6f0fa;
+    padding: 20px 80px;
+}
+
+.game-info {
+    background-color: white;
+    padding: 50px;
+    display: flex;
+    gap: 30px;  
+}
+
+.nintendoText {
+    border-bottom: 2px solid var(--nintendo-color);
+    width: max-content;
+    padding: 0px 0px 5px 0px;
+    margin-bottom: 24px;
+}
+
+.text-about-game h3 {
+    margin-top: 50px;
+    margin-bottom: 30px;
+    font-size: 30px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.text-about-game button {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: var(--nintendo-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 20px;
+    width: 100%;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.buy-heart-icon {
+    color: var(--nintendo-color);
+    position: absolute;
+    right: 0; 
+    cursor: pointer;
+}
+
+.text-about-game p:last-child {
+    font-size: 14px;
+}
+
+.information {
+    padding: 50px 100px;
+}
+
+.information header {
+    display: flex;
+    gap: 30px;
+}
+
+.texts p {
+    margin-top: 30px;
+}
+
+.texts a {
+    color: var(--nintendo-color);
+    text-decoration: none;
+}
+
+.texts a::before {
+    content: "+";
+    color: var(--nintendo-color);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.list-block {
+    margin-top: 50px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.ESRB {
+    background-color: #efefef;
+    width: 550px;
+    padding: 20px;
+}
+
+.ESRB header {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0px;
+}
+
+.ESRB-rating {
+    background-color: white;
+    padding: 20px 20px;
+    display: flex;
+    box-shadow: 2px 2px 10px #ccc,
+                -2px -2px 10px #ccc;
+}
+
+.ESRB-texts {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0px 0px 0px 15px;
+    text-align: left;
+}
+
+.ESRB-texts p:first-child {
+    padding: 0px 0px 5px 0px;
+    border-bottom: 1px solid black;
+}
+
+.supporting {
+    background-color: #efefef;
+    width: max-content;
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.supporting header {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0px;
+}
+
+.platforms {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.icon-platform {
+    padding: 10px 30px;
+    background-color: #0b2b6b;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.platform-block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.characteristic {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.column-text a {
+    color: var(--nintendo-color);
+    text-decoration: underline var(--nintendo-color);
+    font-weight: bold;
+}
+
+.column-text:has(a) {
+    display: flex;
+    gap: 15px;
+}
+
+.column-text h4 {
+    color: #929393;
+    font-weight: 400;
+}
+
+.column-icon, .column-text {
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}
+
+.chrst-icon {
+    font-size: 30px;
+}
+
+.column-icon h4 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nintendo-online {
+    background-color: #efefef;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 330px;
+    overflow: hidden;
+    box-sizing: border-box;
+    margin-top: 50px;
+}
+
+.nintendo-online p {
+    font-weight: bold;
+}
+
+.nintendo-online p:nth-of-type(1) {
+    max-width: 57%;
+}
+
+.nintendo-online img {
+    margin-bottom: 20px;
+}
+
+.nintendo-online p a {
+    color: var(--nintendo-color);
+    text-decoration: underline var(--nintendo-color);
+    font-weight: bold;   
+}
+
+.nintendo-online p:has(a) {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.nintendo-online button {
+    background-color: var(--nintendo-color);
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.games { 
+  display: flex; 
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+} 
+
+.games header {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.games header h2 {
+  font-size: 24px;
+  color: #333;
+  margin: 0;
+  text-align: left;
+}
+
+.game-card { 
+  width: 230px;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  overflow: hidden;
+} 
+
+.game-card figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+}
+
+.game-card img { 
+  width: 100%; 
+  height: auto; 
+  display: block;
+} 
+
+.game-card figcaption { 
+  padding: 15px 15px 0px 15px; 
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  position: relative;
+} 
+
+.game-card h3 { 
+  font-size: 14px;
+  font-weight: normal;
+  color: black;
+  margin: 0 0 15px 0;
+  line-height: 1.4;
+  min-height: 40px;
+} 
+
+.game-card h4 { 
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  margin: auto 0 10px 0;
+} 
+
+.demo {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: #0061fb;
+    color: white;
+    text-align: center;
+}
+
+.sale {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: var(--nintendo-color);
+    color: white;
+    text-align: center;
+}
+
+.discount {
+    background-color: var(--nintendo-color);
+    color: white;
+    width: 23%;
+    border-radius: 50px 0px 0px 50px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.heart-icon {
+    color: var(--nintendo-color);
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin: 10px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.oldCost {
+    color: #b1b1b1;
+    font-size: 12px;
+}
+
+.games footer p {
+    color: #929393;
+}
+
+.games footer {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.social-media {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--nintendo-color);
+    padding: 20px;
+    align-items: center;
+}
+
+.social-media nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-right: 20px;
+}
+
+.medias-icon {
+    color: white;
+    font-size: 24px;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.medias-icon:hover {
+    transform: scale(1.3);
+}
+
+.grid-links {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    padding: 50px;
+    gap: 20px;
+}
+
+.links:not(#two-blocks, #not-bd) {
+    border-right: 1px solid #ccc;
+}
+
+.part-one, .part-two {
+    border-left: 1px solid #ccc;
+    padding-left: 20px;
+}
+
+.part-two {
+    margin-top: 24px;
+}
+
+.left-bd {
+   border-left: 1px solid #ccc;
+   padding-left: 24px;
+}
+
+.links a {
+    color: var(--nintendo-color);
+    text-decoration: none;
+    display: block;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.links h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.copyright {
+    background-color: #242424;
+    padding: 50px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.copyright nav {
+    display: flex;
+    gap: 15px;
+}
+
+.copyright p {
+    font-size: 11px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.copyright nav a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.copyright nav a:hover {
+    text-decoration: underline;
+}
+
+#region {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#region:hover {
+    text-decoration: underline;
+}
+
+.ESRB-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+}
+
+.ESRB-footer div a {
+    color: var(--nintendo-color);
+}
+
+.author-container {
+    position: relative;
+    margin-left: 70px;
+}
+
+.author {
+    background-color: var(--nintendo-color);
+    padding: 10px;
+    color: white;
+    font-family: cursive;
+    padding: 10px;
+    width: max-content;
+    height: max-content;
+    border-radius: 15px;
+    position: absolute;
+    top: -50px;
+    left: -70px;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.author::after {
+    content: "";
+    border: 5px solid transparent;
+    border-top-color: var(--nintendo-color);
+    position: absolute;
+    left: 46%;
+    bottom: -8px;
+}
+
+.author-container:hover .author {
+    opacity: 1;
+}
+
+#signature {
+    cursor: pointer;
+}
+
+#cookies-notif {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    width: 20%;
+    height: max-content;
+    border-radius: 15px;
+    font-family: system-ui;
+    border: 2px solid var(--nintendo-color);
+    color: var(--nintendo-color);
+    transform: translateY(600px);
+    overflow-x: hidden;
+}
+
+#cookies-notif h2 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#cookies-notif button {
+    background-color: transparent;
+    padding: 10px 40px;
+    border: 2px solid var(--nintendo-color);
+    border-radius: 5px;
+    margin-top: 15px;
+    font-size: 16px;
+    transition: .5s;
+    cursor: pointer;
+    color: var(--nintendo-color);
+}
+
+#cookies-notif button:hover {
+    background-color: var(--nintendo-color);
+    color: white;
+}
+
+.cookies-anim {
+    animation: move 1s linear forwards;
+}
+
+@keyframes move {
+    to { transform: translateY(0px); }
+}
+
+#mario {
+    z-index: -1;
+    position: absolute;
+    left: -50px;
+    bottom: 100px;
+}
