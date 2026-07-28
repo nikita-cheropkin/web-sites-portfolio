@@ -1,0 +1,148 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+:root {
+    --font-one: "Montserrat";
+    --font-two: "Fraunces";
+    --green-color: #3d8168;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url("../Fonts/Montserrat-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Fraunces";
+    src: url("../Fonts/Fraunces-VariableFont.ttf");
+}
+
+body {
+    background-color: #f3eae3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.frame-container {
+    display: flex;
+    width: 600px;
+    height: 500px;
+}
+
+.left, .right {
+  flex: 1 1 50%;
+}
+
+.left {
+    background-color: aqua;
+    position: relative;
+    width: 100%;
+}
+
+.left img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.right {
+    background-color: white;
+    padding: 30px;
+}
+
+.right h1 {
+    color: gray;
+    letter-spacing: 7px;
+    font-size: 1.0em;
+    font-family: var(--font-one);
+}
+
+.right h2 {
+    font-family: var(--font-two);
+    font-size: 2.3em;
+    max-width: 270px;
+    margin: 20px 0px;
+    line-height: 40px;
+}
+
+.right p {
+    color: grey;
+    margin-bottom: 30px;
+    max-width: 400px;
+}
+
+.costs {
+    position: relative;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+#cost {
+    color: var(--green-color);
+    font-family: var(--font-two);
+    font-size: 2.2em;
+}
+
+#old-cost {
+    color: grey;
+    text-decoration: line-through;
+}
+
+#addCart {
+    background-color: var(--green-color);
+    padding: 15px 0px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .5s;
+}
+
+#addCart:hover {
+    background-color: #1a4031;
+}
+
+@media (max-width: 600px) {
+    .frame-container {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .left img {
+        position: static;
+        height: 300px;
+    }
+
+    .left {
+        height: 300px;
+    }
+
+    footer {
+        position: absolute;
+        top: 50px;
+        left: 100px;
+    }
+}
+
+footer {
+    max-width: 250px;
+}
