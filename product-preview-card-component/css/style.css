@@ -33,12 +33,12 @@ body {
 
 .frame-container {
     display: flex;
-    width: 600px;         /* Карточка перестанет сжиматься по горизонтали */
-    height: 500px;        /* Высота обеих половин станет одинаковой */
+    width: 600px;
+    height: 500px;
 }
 
 .left, .right {
-  flex: 1 1 50%;        /* Каждая колонка займет ровно половину (50%) */
+  flex: 1 1 50%;
 }
 
 .left {
@@ -53,7 +53,7 @@ body {
   top: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;    /* Картинка заполнит блок без искажения пропорций */
+  object-fit: cover;
 }
 
 .right {
