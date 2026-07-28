@@ -1,0 +1,99 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+:root {
+    --color-one: #f5d04e;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--color-one);
+    height: 100vh;
+    cursor: url("../Images/hand.png"), auto;
+    gap: 50px;
+}
+
+.app-frame {
+    background-color: white;
+    width: max-content;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: 5px 5px 0px black;
+}
+
+.app-frame figure {
+    width: max-content;
+}
+
+.app-frame figure img {
+    border-radius: 15px;
+}
+
+.app-frame figure figcaption {
+    margin-top: 20px;
+}
+
+#status {
+    background-color: var(--color-one);
+    width: max-content;
+    border-radius: 5px;
+    padding: 3px 10px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#date {
+    font-weight: bold;
+    font-size: 0.7em;
+}
+
+h3 {
+    margin: 15px 0px;
+    color: #f2dd65;
+}
+
+#descp {
+    max-width: 300px;
+    color: grey;
+}
+
+#author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: .7em;
+    margin: 20px 0px 10px 0px;
+}
+
+footer {
+    font-weight: bold;
+    text-align: center;
+    width: 250px;
+}
+
+footer a {
+    color: black;
+}
+
+#signature {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 15px;
+}
+
+@media (max-width: 600px) {
+    #signature {
+        left: 0;
+        bottom: -50px;
+    }
+}
