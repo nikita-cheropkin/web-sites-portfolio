@@ -33,7 +33,7 @@ The website includes:
 
 ## Screenshot
 
-![Ghost of Tsushima Website](images/screenshot.jpg)
+![Ghost of Tsushima Website](screenshot.jpg)
 
 ## Links
 
