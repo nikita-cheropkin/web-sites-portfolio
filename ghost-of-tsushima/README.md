@@ -34,7 +34,7 @@ The website includes:
 ## Screenshot
 
 ![Ghost of Tsushima Website](screenshot.jpg)
-![Ghost of Tsushima Mobile Website](mobile-screenshot.jpg)
+<img src="mobile-screenshot.jpg" width="300" alt="Ghost of Tsushima Mobile Website">
 
 ## Links
 
