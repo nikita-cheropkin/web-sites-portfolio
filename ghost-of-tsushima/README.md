@@ -38,7 +38,7 @@ The website includes:
 
 ## Links
 
-- Live Site URL: [Ghost of Tsushima Website](https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/)
+- Live Site URL: [Ghost of Tsushima Website](https://ghost-of-tsushima-1.netlify.app/)
 - Repository URL: [GitHub Repository](https://github.com/YOUR-USERNAME/YOUR-REPOSITORY)
 
 ## Technologies
